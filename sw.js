@@ -1,4 +1,4 @@
-const BUILD="v72-9d33ab524b";
+const BUILD="v74-no-reminder-20261205";
 const SCOPE=self.registration.scope;
 const PREFIX='math1-quest:'+SCOPE+':';
 const CACHE=PREFIX+BUILD;
@@ -18,6 +18,9 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
 })()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
  for(const k of await caches.keys())if(k.startsWith(PREFIX)&&k!==CACHE)await caches.delete(k);
+ // Remove a previous v73 push subscription, if the device has one.
+ try{const sub=await self.registration.pushManager?.getSubscription();if(sub)await sub.unsubscribe();}catch(e){}
+ try{const notices=await self.registration.getNotifications?.();for(const n of notices||[])if(n.tag==='quest-review'||n.tag==='quest-test')n.close();}catch(e){}
  await self.clients.claim();
 })()));
 self.addEventListener('message',e=>{if(e.data?.type==='QUEST_ACTIVATE')e.waitUntil(self.skipWaiting());});
