@@ -1,4 +1,4 @@
-const BUILD="v79-random-timed-zoom-20261206";
+const BUILD="v83-linked-math-20261206";
 const SCOPE=self.registration.scope;
 const PREFIX='math1-quest:'+SCOPE+':';
 const CACHE=PREFIX+BUILD;
