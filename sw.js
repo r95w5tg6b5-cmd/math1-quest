@@ -1,4 +1,4 @@
-const BUILD="v76-final-test-20261206";
+const BUILD="v78-ui-refinement-20261206";
 const SCOPE=self.registration.scope;
 const PREFIX='math1-quest:'+SCOPE+':';
 const CACHE=PREFIX+BUILD;
