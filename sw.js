@@ -1,4 +1,4 @@
-const BUILD="v92-performance-20261206";
+const BUILD="v95-math-motion-20261206";
 const SCOPE=self.registration.scope;
 const PREFIX='math1-quest:'+SCOPE+':';
 const CACHE=PREFIX+BUILD;
