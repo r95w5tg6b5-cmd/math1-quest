@@ -1,4 +1,4 @@
-const BUILD="v85-no-double-tap-20261206";
+const BUILD="v92-performance-20261206";
 const SCOPE=self.registration.scope;
 const PREFIX='math1-quest:'+SCOPE+':';
 const CACHE=PREFIX+BUILD;
