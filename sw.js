@@ -1,4 +1,4 @@
-const BUILD="v129-board-audit-20261207";
+const BUILD="v130-safe-reset-20261207";
 const SCOPE=self.registration.scope;
 const PREFIX='math1-quest:'+SCOPE+':';
 const CACHE=PREFIX+BUILD;
