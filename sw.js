@@ -1,4 +1,4 @@
-const BUILD="v152-numberline-first-20261209-r1";
+const BUILD="v153-exact-grading-20261209-r1";
 const SCOPE=self.registration.scope;
 const PREFIX='math1-quest:'+SCOPE+':';
 const CACHE=PREFIX+BUILD;
